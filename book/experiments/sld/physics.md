@@ -67,7 +67,7 @@ For the b quark, with $|Q| = 1/3$, the same mixing angle gives $\mathcal{A}_b \a
 At the Z pole the electron mass is negligible, and the vector and axial-vector couplings
 conserve helicity: a left-handed electron annihilates only with a right-handed positron,
 and a right-handed electron only with a left-handed one [@schael2006zpole]. The two spins
-add along the beam, so the Z is made with spin projection $-1$ or $+1$ on the electron
+add along the beam, so the Z is made with spin projection $J_z = \pm 1$ on the electron
 direction, never 0. The Z couples to the left- and right-handed states of a fermion with
 
 $$
@@ -87,31 +87,41 @@ by how much: a fully left-handed beam makes Z bosons $(1 + \mathcal{A}_e)/(1 - \
 \approx 1.35$ times as often as a fully right-handed one.
 
 An electron beam of longitudinal polarisation $P_e$ (equation $\eqref{eq:sld-pe}$) holds a
-fraction $(1 - P_e)/2$ of left-handed electrons, which make Z bosons of projection $-1$ at a
+fraction $(1 - P_e)/2$ of left-handed electrons, which make Z bosons with $J_z = -1$ at a
 rate proportional to $(1 - P_e)(1 + \mathcal{A}_e)$, and a fraction $(1 + P_e)/2$ of
-right-handed ones, which make projection $+1$ at a rate proportional to
+right-handed ones, which make $J_z = +1$ at a rate proportional to
 $(1 + P_e)(1 - \mathcal{A}_e)$. The positron beam is unpolarised. The total rate is
-proportional to the sum, $2(1 - P_e\mathcal{A}_e)$, and the net spin of the Z is set by the
-difference.
+proportional to the sum, $2(1 - P_e\mathcal{A}_e)$.
 
 !!! definition "Net helicity of the Z"
-    The fraction of Z bosons with spin projection $-1$ on the electron direction minus the
-    fraction with $+1$, counted left minus right like $\mathcal{A}_e$ and $A_{LR}$:
+    The asymmetry of the cross sections $\sigma_-$ and $\sigma_+$ for producing a Z with
+    spin projection $J_z = -1$ and $J_z = +1$ on the electron beam direction,
 
     $$
-    \begin{aligned}
-    \hat{\mathcal{A}}(P_e)
-    &= \frac{(1 - P_e)(1 + \mathcal{A}_e) - (1 + P_e)(1 - \mathcal{A}_e)}
-    {(1 - P_e)(1 + \mathcal{A}_e) + (1 + P_e)(1 - \mathcal{A}_e)}\\
-    &= \frac{\mathcal{A}_e - P_e}{1 - \mathcal{A}_e P_e}.
-    \end{aligned}
-    \label{eq:sld-zhelicity}
+    \hat{\mathcal{A}} = \frac{\sigma_- - \sigma_+}{\sigma_- + \sigma_+}.
+    \label{eq:sld-zhelicity-def}
     $$
 
-An unpolarised beam still makes polarised Z bosons, with $\hat{\mathcal{A}}(0) =
+    The Z is produced at rest, so its helicity is defined with respect to the electron
+    beam.
+
+With the production rates above, a beam of polarisation $P_e$ gives
+
+$$
+\begin{aligned}
+\hat{\mathcal{A}}(P_e)
+&= \frac{(1 - P_e)(1 + \mathcal{A}_e) - (1 + P_e)(1 - \mathcal{A}_e)}
+{(1 - P_e)(1 + \mathcal{A}_e) + (1 + P_e)(1 - \mathcal{A}_e)}\\
+&= \frac{\mathcal{A}_e - P_e}{1 - \mathcal{A}_e P_e}.
+\end{aligned}
+\label{eq:sld-zhelicity}
+$$
+
+The sign convention, positive for an excess of $J_z = -1$, follows $\mathcal{A}_e$ and
+$A_{LR}$ and is opposite to that of $P_e$. An unpolarised beam still makes polarised Z bosons, with $\hat{\mathcal{A}}(0) =
 \mathcal{A}_e \approx 0.15$, from the coupling asymmetry alone. At $|P_e| = 0.75$ the
 left-handed beam gives $\hat{\mathcal{A}} \approx 0.81$, so that 90% of its Z bosons have
-projection $-1$, and the right-handed beam gives $\hat{\mathcal{A}} \approx -0.68$. The
+$J_z = -1$, and the right-handed beam gives $\hat{\mathcal{A}} \approx -0.68$. The
 Born-level angular distribution of $e^+e^- \to Z \to f\bar f$ is then [@schael2006zpole]
 
 $$
@@ -129,7 +139,7 @@ with $\sigma_f$ the total cross section for unpolarised beams and $\theta$ the a
 outgoing fermion to the electron beam. The beam polarisation enters only through the rate
 and the net helicity of the Z, and the final-state fermion analyses that helicity through
 $\mathcal{A}_f$. A fermion with $\mathcal{A}_f > 0$ is mostly left-handed, so angular-momentum
-conservation sends it along the electron direction when the Z has projection $-1$. Two
+conservation sends it along the electron direction when the Z has $J_z = -1$. Two
 asymmetries follow.
 
 !!! definition "Left-right asymmetry"
