@@ -61,19 +61,41 @@ Table: SLC parameters in the 1980 conceptual design [@slac1980cdr], in the later
 
 ## The polarised source
 
+Each electron reaching the interaction point is either right-handed, with its spin along
+its momentum, or left-handed, with its spin against it. A bunch holds both, and its
+longitudinal polarisation is the net fraction of right-handed electrons,
+
+$$
+P_e = \frac{n_R - n_L}{n_R + n_L},
+\label{eq:sld-pe}
+$$
+
+where $n_R$ and $n_L$ count the right- and left-handed electrons of the bunch. A fraction
+$(1 + P_e)/2$ of the electrons is then right-handed and $(1 - P_e)/2$ left-handed. An
+unpolarised beam, $P_e = 0$, holds equal numbers of both, and a beam with $P_e = -0.75$ is
+87.5% left-handed. The sign convention, positive for right-handed, is that of
+the SLD analyses.
+
 Polarised electrons came from a GaAs photocathode lit by circularly polarised light from a
-titanium–sapphire laser [@schael2006zpole]. A Pockels cell set the sense of the circular
-polarisation, and so the electron helicity, for every pulse from a pseudo-random sequence
-at 120 Hz [@woods1996polbeam]. The random choice is what makes the left-right asymmetry a
-counting measurement: the two helicities share every beam condition, and a feedback kept
-the helicity dependence of the beam current below $10^{-4}$ [@schael2006zpole].
+titanium–sapphire laser [@schael2006zpole]. Light just above the band gap lifts electrons
+from the $P_{3/2}$ valence band to the $S_{1/2}$ conduction band, and angular-momentum
+conservation makes a photon of one helicity fill the two conduction-band spin states in
+the ratio 3:1. The photoemitted electrons are therefore polarised, with a sign set by the
+sense of the light [@sldpes]. A Pockels cell chose that sense, and so the sign of $P_e$,
+for every pulse from a pseudo-random sequence at 120 Hz [@woods1996polbeam]. The random
+choice is what makes the left-right asymmetry a counting measurement: the two helicities
+share every beam condition, and a feedback kept the helicity dependence of the beam
+current below $10^{-4}$ [@schael2006zpole].
 
 !!! definition "Electron helicity of a pulse"
-    The sign of the longitudinal polarisation of the electron bunch, chosen at random at
-    the source and recorded with every event. Together with the polarimeter measurement it
-    gives each event its signed beam polarisation.
+    The sign of $P_e$ for the electron bunch of a pulse, chosen at random at the source
+    and recorded with every event. The Compton polarimeter measures $|P_e|$, and the two
+    together give each event its signed beam polarisation.
 
-A bulk GaAs cathode can give at most 50% polarisation [@sldpes]. The 1992 run, with bulk GaAs,
+The 3:1 ratio limits a bulk GaAs cathode to $(3 - 1)/(3 + 1) = 50\%$. Strain lifts the
+degeneracy of the $|m_j| = 3/2$ and $1/2$ levels of the valence band, so that light of the
+right wavelength excites only one transition and the polarisation can in principle reach
+100% [@sldpes]. The 1992 run, with bulk GaAs,
 reached $(22.4\pm0.6)\%$ [@abe1993alr]; a strained GaAs cathode raised it to
 $(63.0\pm1.1)\%$ in 1993 [@abe1994alr], and a thinner strained layer on GaAsP to
 $(77.23\pm0.52)\%$ in 1994–95 [@abe1997alr; @woods1996polbeam]. The 1996 and 1997–98
@@ -82,8 +104,9 @@ runs, with different cathodes, averaged $(76.16\pm0.40)\%$ and $(72.92\pm0.38)\%
 line to the damping ring turned the spin vertical for storage, and it stayed vertical
 along the linac. From 1993 two vertical orbit bumps in the electron arc turned it
 longitudinal at the collision; in 1992 the spin-rotator solenoids after the ring and in the
-linac had done this [@woods1996polbeam]. The positrons were unpolarised: a dedicated measurement
-in 1998 found $(-0.02\pm0.07)\%$ [@abe2000alr].
+linac had done this [@woods1996polbeam]. Only the electrons were polarised. The positrons,
+made in the target, were unpolarised: a dedicated measurement in 1998 found
+$(-0.02\pm0.07)\%$ [@abe2000alr].
 
 ## The Compton polarimeter
 
@@ -93,7 +116,7 @@ thousand electrons per pulse Compton-scatter (Figure 4.3); a pair of dipoles
 sweeps them out of the beam into a nine-channel gas Cherenkov detector that covers
 17 to 30 GeV [@schael2006zpole; @abe2000alr]. The rate in each channel depends on whether
 the electron and photon helicities are parallel or opposite, and the asymmetry between the
-two is the product of the electron polarisation, the laser polarisation and the Compton
+two is the product of $|P_e|$, the laser polarisation and the Compton
 analysing power at that energy. The analysing power reaches its maximum of 0.748 at the
 kinematic edge of 17.4 GeV and crosses zero at 25.2 GeV
 [@schael2006zpole; @woods1996polarimeter].
@@ -104,7 +127,7 @@ A three-minute run measured the polarisation to about 1% statistically
 [@schael2006zpole]. The relative systematic uncertainty fell from 2.7% in 1992 to 0.50% in
 1996–98, where the calibration of the analysing power was the largest term, checked from
 1996 by two independent photon detectors [@abe2000alr; @schael2006zpole]. Every event
-carries the helicity of its pulse and the polarisation of the nearest polarimeter
+carries the sign of $P_e$ from its pulse and $|P_e|$ from the nearest polarimeter
 measurement [@sldpolarimetry]. In the mini-DST, PHBM stores the two as one signed
 polarisation. A further PHBM word, decoded from the data and not yet released, holds the
 time to that measurement; four data files of 1998 carry a fixed average polarisation of 73%
@@ -125,9 +148,11 @@ $91.237\pm0.029$ GeV, against $91.26\pm0.03$ GeV in 1996 [@schael2006zpole; @abe
 !!! summary "Key points"
     - The SLC collided single bunches of 45.6 GeV electrons and positrons at 120 Hz after
       accelerating both in the 3 km SLAC linac.
-    - The electron helicity was chosen at random for every pulse; the polarisation rose
-      from 22% in 1992 to between 73% and 77% from 1994.
-    - A Compton polarimeter 30 m downstream measured the polarisation to 0.5% relative in
+    - The beam polarisation $P_e$ is the net fraction of right-handed electrons in a
+      bunch. Only the electrons were polarised. The source set the sign of $P_e$ at
+      random for every pulse, and $|P_e|$ rose from 22% in 1992 to between 73% and 77%
+      from 1994.
+    - A Compton polarimeter 30 m downstream measured $|P_e|$ to 0.5% relative in
       1996–98; energy spectrometers, calibrated for 1997–98 by a Z-pole scan, fixed the
       mean centre-of-mass energy to about 30 MeV.
 

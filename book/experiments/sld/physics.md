@@ -64,18 +64,73 @@ For the b quark, with $|Q| = 1/3$, the same mixing angle gives $\mathcal{A}_b \a
 
 ## Asymmetries with a polarised beam
 
-With an electron beam of longitudinal polarisation $P_e$, positive for right-handed
-helicity, and an unpolarised positron beam, the Born-level angular distribution of
-$e^+e^- \to Z \to f\bar f$ is [@schael2006zpole]
+At the Z pole the electron mass is negligible, and the vector and axial-vector couplings
+conserve helicity: a left-handed electron annihilates only with a right-handed positron,
+and a right-handed electron only with a left-handed one [@schael2006zpole]. The two spins
+add along the beam, so the Z is made with spin projection $-1$ or $+1$ on the electron
+direction, never 0. The Z couples to the left- and right-handed states of a fermion with
 
 $$
-\frac{\mathrm{d}\sigma_f}{\mathrm{d}\cos\theta} = \frac{3}{8}\,\sigma_f
-\left[(1 - P_e\mathcal{A}_e)(1 + \cos^2\theta) + 2(\mathcal{A}_e - P_e)\,\mathcal{A}_f\cos\theta\right],
+\begin{aligned}
+g_{Lf} &= \tfrac{1}{2}\left(g_{Vf} + g_{Af}\right),\qquad
+g_{Rf} = \tfrac{1}{2}\left(g_{Vf} - g_{Af}\right),\\
+\mathcal{A}_f &= \frac{g_{Lf}^2 - g_{Rf}^2}{g_{Lf}^2 + g_{Rf}^2},
+\end{aligned}
+\label{eq:sld-glr}
+$$
+
+the second line being equation $\eqref{eq:sld-af}$ written in these couplings. For the
+electron, with $\rho_e = 1$, $g_{Le} = -\tfrac{1}{2} + \sin^2\theta_{\mathrm{eff}}^{\mathrm{lept}} \approx -0.27$
+and $g_{Re} = \sin^2\theta_{\mathrm{eff}}^{\mathrm{lept}} \approx 0.23$. The Z therefore
+couples more strongly to left-handed electrons, and $\mathcal{A}_e \approx 0.15$ measures
+by how much: a fully left-handed beam makes Z bosons $(1 + \mathcal{A}_e)/(1 - \mathcal{A}_e)
+\approx 1.35$ times as often as a fully right-handed one.
+
+An electron beam of longitudinal polarisation $P_e$ (equation $\eqref{eq:sld-pe}$) holds a
+fraction $(1 - P_e)/2$ of left-handed electrons, which make Z bosons of projection $-1$ at a
+rate proportional to $(1 - P_e)(1 + \mathcal{A}_e)$, and a fraction $(1 + P_e)/2$ of
+right-handed ones, which make projection $+1$ at a rate proportional to
+$(1 + P_e)(1 - \mathcal{A}_e)$. The positron beam is unpolarised. The total rate is
+proportional to the sum, $2(1 - P_e\mathcal{A}_e)$, and the net spin of the Z is set by the
+difference.
+
+!!! definition "Net helicity of the Z"
+    The fraction of Z bosons with spin projection $-1$ on the electron direction minus the
+    fraction with $+1$, counted left minus right like $\mathcal{A}_e$ and $A_{LR}$:
+
+    $$
+    \begin{aligned}
+    \hat{\mathcal{A}}(P_e)
+    &= \frac{(1 - P_e)(1 + \mathcal{A}_e) - (1 + P_e)(1 - \mathcal{A}_e)}
+    {(1 - P_e)(1 + \mathcal{A}_e) + (1 + P_e)(1 - \mathcal{A}_e)}\\
+    &= \frac{\mathcal{A}_e - P_e}{1 - \mathcal{A}_e P_e}.
+    \end{aligned}
+    \label{eq:sld-zhelicity}
+    $$
+
+An unpolarised beam still makes polarised Z bosons, with $\hat{\mathcal{A}}(0) =
+\mathcal{A}_e \approx 0.15$, from the coupling asymmetry alone. At $|P_e| = 0.75$ the
+left-handed beam gives $\hat{\mathcal{A}} \approx 0.81$, so that 90% of its Z bosons have
+projection $-1$, and the right-handed beam gives $\hat{\mathcal{A}} \approx -0.68$. The
+Born-level angular distribution of $e^+e^- \to Z \to f\bar f$ is then [@schael2006zpole]
+
+$$
+\begin{aligned}
+\frac{\mathrm{d}\sigma_f}{\mathrm{d}\cos\theta}
+&= \frac{3}{8}\,\sigma_f
+\left[(1 - P_e\mathcal{A}_e)(1 + \cos^2\theta) + 2(\mathcal{A}_e - P_e)\,\mathcal{A}_f\cos\theta\right]\\
+&= \frac{3}{8}\,\sigma_f\,(1 - P_e\mathcal{A}_e)
+\left[1 + \cos^2\theta + 2\hat{\mathcal{A}}(P_e)\,\mathcal{A}_f\cos\theta\right],
+\end{aligned}
 \label{eq:sld-dsigma}
 $$
 
 with $\sigma_f$ the total cross section for unpolarised beams and $\theta$ the angle of the
-outgoing fermion to the electron beam. Two asymmetries follow.
+outgoing fermion to the electron beam. The beam polarisation enters only through the rate
+and the net helicity of the Z, and the final-state fermion analyses that helicity through
+$\mathcal{A}_f$. A fermion with $\mathcal{A}_f > 0$ is mostly left-handed, so angular-momentum
+conservation sends it along the electron direction when the Z has projection $-1$. Two
+asymmetries follow.
 
 !!! definition "Left-right asymmetry"
     The asymmetry of the cross sections for left- and right-handed electron beams,
@@ -91,8 +146,9 @@ Integrating equation $\eqref{eq:sld-dsigma}$ over the angle leaves only the firs
 the left-right asymmetry measures $\mathcal{A}_e$ alone, whatever the final state.
 After a correction of about 2% of its value for initial-state radiation and photon–Z
 interference, the asymmetry at the pole equals it [@schael2006zpole]:
-$A_{LR}^0 = \mathcal{A}_e$. The second term is a forward–backward asymmetry. Without
-polarisation it gives $A_{FB}^{0,f} = \tfrac{3}{4}\mathcal{A}_e\mathcal{A}_f$, which mixes
+$A_{LR}^0 = \mathcal{A}_e$. The second term is a forward–backward asymmetry,
+$\tfrac{3}{4}\hat{\mathcal{A}}\mathcal{A}_f$ for a beam of polarisation $P_e$. Without
+polarisation $\hat{\mathcal{A}} = \mathcal{A}_e$, and it gives $A_{FB}^{0,f} = \tfrac{3}{4}\mathcal{A}_e\mathcal{A}_f$, which mixes
 the couplings of the initial and the final state. With polarisation, the left-right
 forward–backward asymmetry, or polarised forward–backward asymmetry, formed from the
 forward ($\cos\theta > 0$) and backward cross sections $\sigma_F$ and $\sigma_B$ with left-
@@ -154,6 +210,10 @@ efficiencies, and with them $\mathcal{A}_e$ from τ pairs, are not affected
 !!! summary "Key points"
     - The asymmetries depend on the ratio of the Z couplings through $\mathcal{A}_f$, and
       that ratio depends only on the effective mixing angle.
+    - Helicity is conserved at the Z vertex, and the Z couples more strongly to
+      left-handed electrons. Its net helicity, $\mathcal{A}_e \approx 0.15$ for an
+      unpolarised beam, is about $0.81$ or $-0.68$ at $|P_e| = 0.75$, and it sets the
+      asymmetry between forward and backward fermions in every final state.
     - With a polarised electron beam the left-right asymmetry measures $\mathcal{A}_e$
       from the helicity counts and the beam polarisation alone, and it changes eight times
       faster than the mixing angle.
