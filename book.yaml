@@ -39,3 +39,7 @@ parts:
           - decoding.md
           - mc-records.md
           - measurements.md
+  - dir: statistics
+    title: Statistics
+    chapters:
+      - uncertainty-intervals.md
