@@ -10,6 +10,9 @@ move on.
 
 - **Part I: High Energy Physics**: event generation, detector simulation and
   statistical inference.
+- **Part II: Experiments**: the SLD experiment at the SLAC Linear Collider.
+- **Part III: Statistics**: uncertainty intervals for counted and weighted
+  data, and their propagation.
 
 ## Building locally
 
